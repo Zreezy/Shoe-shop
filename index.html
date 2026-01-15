@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoe Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container top-flex">
+        <img src="assets/logo.png" class="logo">
+        <div class="search">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+            <button type="button" id="searchBtn">Tìm kiếm</button>
+        </div>
+        <div class="cart">🛒</div>
+    </div>
+</div>
+
+<!-- NAV -->
+<div class="nav-bar">
+    <div class="container nav-flex">
+
+        <!-- DANH MỤC HOVER -->
+        <div class="menu-wrapper">
+            <div class="menu-title">☰ DANH MỤC SẢN PHẨM</div>
+
+            <div class="dropdown">
+				<a href="#" data-filter="all">Tất cả sản phẩm</a>
+                <a href="#">Mua 1 Tặng 1</a>
+                <a href="#">Sản phẩm bán chạy</a>
+                <a href="#" data-filter="nike">Giày Nike</a>
+                <a href="#" data-filter="adidas">Giày Adidas</a>
+                <a href="#" data-filter="mlb">Giày MLB</a>
+                <a href="#">Giày Asics</a>
+                <a href="#">Giày Converse</a>
+                <a href="#">Hãng khác</a>
+                <a href="#">Tin tức</a>
+            </div>
+        </div>
+
+        <!-- MENU BÊN PHẢI -->
+        <a href="#">MUA 1 TẶNG 1</a>
+        <a href="#">SẢN PHẨM BÁN CHẠY</a>
+        <a href="#">GIÀY NAM</a>
+        <a href="#">GIÀY NỮ</a>
+        <a href="#">ĐỐI TÁC SỈ</a>
+
+    </div>
+</div>
+
+<!-- BANNER -->
+<section class="container">
+    <img src="assets/banner.jpg" class="banner">
+</section>
+
+<!-- SECTION TITLE -->
+<div class="container section-title">
+    <h2>SẢN PHẨM CỦA CHÚNG TÔI</h2>
+</div>
+
+<!-- PRODUCT GRID -->
+<section class="container products" id="productGrid">
+
+    <a href="product.html?id=1"
+	class="product-link product-card"
+	data-category="nike">
+    <img src="assets/products/nike.jpg">
+    <div class="content">
+        <h3 class="product-name">Giày Nike Air</h3>
+        <p class="price">1.200.000đ</p>
+    </div>
+</a>
+
+
+	<a href="product.html?id=2" 
+	class="product-link product-card"
+	data-category="adidas">
+    <img src="assets/products/adidas.jpg">
+    <div class="content">
+        <h3 class="product-name">Giày Adidas Run</h3>
+        <p class="price">990.000đ</p>
+    </div>
+</a>
+
+    <a href="product.html?id=3"
+	class="product-link product-card"
+	data-category="MLB">
+        <img src="assets/products/MLB.jpg">
+        <div class="content">
+            <h3 class="product-name">Giày MLB BigBall Chunky</h3>
+            <p class="price">1.350.000đ</p>
+        </div>
+ </a>
+
+    <a href="product.html?id=4"
+	class="product-link product-card"
+	data-category="nike">
+        <img src="assets/products/Jordan.jpg">
+        <div class="content">
+             <h3 class="product-name">Giày Nike Jordan</h3>
+            <p class="price">1.800.000đ</p>
+        </div>
+ </a>
+ 
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+
